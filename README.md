@@ -5,10 +5,20 @@
 
 ###
 
-<p align="left">I have been coding since 2018 and have experience in Java, Python, C, JavaScript/HTML/CSS, R,SQL and Rust.</p>
-<p>I am currently working as a Programming Instructor/Software Developer @ Computing For All</p>
+<p align="left">
+  👋 Software Engineer @ Redfin<br>
+  🎓 B.S. in Computer Science, University of Washington<br>
+  💻 Coding since 2018
+</p>
 
-<p align="left">I have a Bachelor of Science in Computer Science and Systems from the University of Washington</p>
+<p align="left">
+  <strong>Languages & Technologies:</strong><br>
+  Java • Python • C • JavaScript • HTML/CSS • SQL • R • Rust
+</p>
+
+<p align="left">
+  Most of my current work is in private repositories, so GitHub activity here may not reflect what I'm actively working on.
+</p>
 
 
 <div align="center">
