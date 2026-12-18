@@ -17,7 +17,7 @@
 </p>
 
 <p align="left">
-  Most of my current work is in private repositories, so GitHub activity here may not reflect what I'm actively working on.
+  Most of my current work is in private repositories on another github account, so GitHub activity here doesn't reflect what I'm actively working on.
 </p>
 
 
